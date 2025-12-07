@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- internal css -->
+    <style>
+        /* untuk ngereset settingan css nya */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            /* css */
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+        }
+
+        /* titik untuk class */
+        .card {
+            width: 300px;
+            background-color: beige;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .card .content {
+            padding: 20px;
+        }
+
+        .card .content .kategori {
+            background-color: aqua;
+            width: fit-content;
+            padding: 5px 10px;
+            border-radius: 40px;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .card .content h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .card .content p {
+            color: rgb(155, 155, 155);
+        }
+
+        .card .content .kategori.meme {
+            background-color: blueviolet;
+        }
+
+        .card .content .kategori.patrick {
+            background-color: rgb(0, 123, 255);
+        }
+
+        .card .content h2:hover {
+            color: rgb(172, 207, 0);
+            text-decoration: underline;
+            font-style: italic;
+            cursor: pointer;
+            text-decoration-color: rgb(94, 255, 0);
+        }
+
+        .card .content .kategori.gurita {
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://media.tenor.com/XnpSGG328o8AAAAM/spongebob.gif" alt="spongebob">
+
+        <div class="content">
+            <div class="kategori meme">
+                meme
+            </div>
+            <h2>Apa itu meme</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium itaque culpa eius consectetur odit voluptate.</p>
+        </div>
+    </div>
+
+   
+    <div class="card">
+        <img src="https://asset.kompas.com/crops/0QuehL22Sii0l8YTbuTlhCXEsIA=/252x127:1779x1146/1200x800/data/photo/2022/09/30/63369d9620270.jpg" alt="patrick">
+
+        <div class="content">
+            <div class="kategori patrick">
+                patrick
+            </div>
+            <h2>patrick</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium itaque culpa eius consectetur odit voluptate.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://ichef.bbci.co.uk/news/1024/branded_indonesia/14683/production/_120878538_4cfca0d7-2b27-474f-93b7-4c31269c5cdf.jpg" alt="gurita">
+
+        <div class="content">
+            <div class="kategori gurita">
+                gurita
+            </div>
+            <h2>gurita</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium itaque culpa eius consectetur odit voluptate.</p>
+        </div>
+    </div>
+</body>
+</html>
